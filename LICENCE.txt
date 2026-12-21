@@ -1,0 +1,29 @@
+FM27 Editor Licence
+
+Copyright (c) 2026 scott0705-arch. All rights reserved.
+
+"The software" means FM27 Editor: its DLL, installer, artwork, and documentation.
+
+You may:
+- download, install, and use the software for free, for personal use
+- keep backup copies for yourself
+- show the software in videos, streams, and screenshots
+- link to its official GitHub page.
+
+Unless you have written permission from the copyright holder, you may not:
+- change the software, or make other software from it
+- share, re-upload, or bundle copies of it, changed or not
+- sell it, or charge for access to it
+- remove this licence or claim the software as your own.
+
+These limits don't take away any right that the law gives you and that can't be excluded by a licence.
+
+If you break these terms, your permission to use the software ends.
+
+Other people's work: BepInEx is a separate project with its own licence (LGPL-2.1) and isn't included in this
+download. Football Manager belongs to Sports Interactive and SEGA. This licence gives you no rights in either. The
+software is unofficial, and isn't approved by or connected with Sports Interactive or SEGA.
+
+No warranty: the software is provided "as is", without warranty of any kind. As far as the law allows, the copyright
+holder isn't liable for any loss or damage from using it, including damaged save files or loss of access to a game or
+account. Nothing in this licence limits liability that can't be limited by law.
