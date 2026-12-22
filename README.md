@@ -1,16 +1,32 @@
 # FM27 Editor
 
-A free in-game player editor for Football Manager 27 on PC (Xbox app version).
+A free in-game editor for players and their contracts in Football Manager 27 on PC (Xbox app version).
 
-Open a player's profile, click the quill-and-inkpot button next to FM's Search button (or press F7), type new values, and click Apply. Changes show in the game straight away, and are kept when you save.
+Open a player's profile, click the quill-and-inkpot button next to FM's Search button (or press F7), pick a tab, type new values, and click Apply. Changes show in the game straight away, and are kept when you save.
 
-You can edit:
+**Stats**
 
 - Current and Potential Ability
 - all visible attributes, including goalkeeping
 - hidden attributes and personality
 - left and right foot
 - position ratings
+
+**Contract**
+
+- wage, loyalty bonus, and contract type
+- start date, expiry date, and the date he joined
+- squad number
+- agreed playing time, now and in a later season
+- bonuses and clauses: change, add, or remove them, including release clauses with an expiry date
+- competition bonuses: change or remove them, or add one for a competition his club is in
+
+Good to know:
+
+- Wages and fees are in pounds, whichever currency FM is set to. FM rounds the figures it shows, and the editor shows the exact ones.
+- The loyalty bonus is the amount for the whole contract. FM shows what's left to pay.
+- For a player on loan, you're editing the contract with the club that owns him.
+- Contracts can't be edited while FM is saving or processing days.
 
 ## Before you start
 
@@ -38,7 +54,7 @@ To update, close the game and run the new version's `Install.cmd`.
 ## If it says "Read-only"
 
 - **Online game:** the editor shows a player's values but never changes them in an online game.
-- **Check failed:** before allowing edits, the editor compares what it reads with what the game shows for your squad. If they don't match, which is most likely after a game update, editing stays off until there's a new version.
+- **Check failed:** before allowing edits, the editor compares what it reads with what the game shows for your squad. Stats and contracts are checked separately. If they don't match, which is most likely after a game update, editing stays off until there's a new version.
 
 ## Reporting a problem
 
