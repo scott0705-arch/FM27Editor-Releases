@@ -1,6 +1,6 @@
 # FM27 Editor
 
-A free in-game editor for players and their contracts in Football Manager 27 on PC (Xbox app version).
+A free in-game editor for players, their contracts, and your team in Football Manager 27 on PC (Xbox app version).
 
 Open a player's profile, click the quill-and-inkpot button next to FM's Search button (or press F7), pick a tab, type new values, and click Apply. Changes show in the game straight away, and are kept when you save.
 
@@ -20,13 +20,34 @@ Open a player's profile, click the quill-and-inkpot button next to FM's Search b
 - agreed playing time, now and in a later season
 - bonuses and clauses: change, add, or remove them, including release clauses with an expiry date
 - competition bonuses: change or remove them, or add one for a competition his club is in
+- move him to another club, or loan him to yours or another
+- commit him to your national team or another he has the nationality for, even if he already has caps
+- terminate his contract, which makes him a free agent with no payoff
+
+The moves and Terminate Contract happen as soon as you confirm them with a second click, and the editor can't undo them.
+
+**Quick Options**
+
+These work on the whole team you manage, straight away:
+
+- change everyone's morale
+- register players outside the registration window, on FM's own registration screen and by its squad rules
+- raise team cohesion to the maximum
+- raise familiarity with every tactic you have set up
+- remove all injuries (everyone is also made fully fit and match sharp)
+- remove all bans
+- remove all unhappiness, along with any promises you made about it
+- remove a board or supporter objective
 
 Good to know:
 
 - Wages and fees are in pounds, whichever currency FM is set to. FM rounds the figures it shows, and the editor shows the exact ones.
 - The loyalty bonus is the amount for the whole contract. FM shows what's left to pay.
 - For a player on loan, you're editing the contract with the club that owns him.
-- Contracts can't be edited while FM is saving or processing days.
+- A player who moves club keeps his wage, expiry date, and clauses, and there's no fee. A loan lasts until the end of the season, and the club that owns him keeps paying his wages.
+- FM works out familiarity from more than training, so it may not reach 100% for every player.
+- The objectives you can remove are those on FM's Actionable Objectives tabs. FM can set new ones later.
+- Contracts, moves, and Quick Options can't be used while FM is saving or processing days.
 
 ## Before you start
 
@@ -53,7 +74,7 @@ To update, close the game and run the new version's `Install.cmd`.
 
 ## If it says "Read-only"
 
-- **Online game:** the editor shows a player's values but never changes them in an online game.
+- **Online game:** the editor shows a player's values but never changes anything in an online game.
 - **Check failed:** before allowing edits, the editor compares what it reads with what the game shows for your squad. Stats and contracts are checked separately. If they don't match, which is most likely after a game update, editing stays off until there's a new version.
 
 ## Reporting a problem
