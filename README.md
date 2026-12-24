@@ -1,10 +1,10 @@
 # FM27 Editor
 
-A free in-game editor for players, their contracts, and your team in Football Manager 27 on PC (Xbox app version).
+A free in-game editor for players, their contracts and loans, and your team in Football Manager 27 on PC (Xbox app version).
 
 Open a player's profile, click the quill-and-inkpot button next to FM's Search button (or press F7), pick a tab, type new values, and click Apply. Changes show in the game straight away, and are kept when you save.
 
-**Stats**
+**Player Stats**
 
 - Current and Potential Ability
 - all visible attributes, including goalkeeping
@@ -20,11 +20,20 @@ Open a player's profile, click the quill-and-inkpot button next to FM's Search b
 - agreed playing time, now and in a later season
 - bonuses and clauses: change, add, or remove them, including release clauses with an expiry date
 - competition bonuses: change or remove them, or add one for a competition his club is in
-- move him to another club, or loan him to yours or another
+- move him to another club
 - commit him to your national team or another he has the nationality for, even if he already has caps
 - terminate his contract, which makes him a free agent with no payoff
 
-The moves and Terminate Contract happen as soon as you confirm them with a second click, and the editor can't undo them.
+**Loan Options**
+
+- loan him to your club or another, or end his loan
+- wage and monthly loan fee the borrowing club pays, with separate amounts for when he doesn't play
+- end date and agreed playing time
+- future fee: optional, mandatory, after a number of matches, or after an achievement such as promotion
+- buy-back fee
+- clauses, such as whether he can be recalled, play in cup matches, or play against his own club
+
+The moves, loans, End Loan, and Terminate Contract happen as soon as you confirm them with a second click, and the editor can't undo them.
 
 **Quick Options**
 
@@ -43,11 +52,15 @@ Good to know:
 
 - Wages and fees are in pounds, whichever currency FM is set to. FM rounds the figures it shows, and the editor shows the exact ones.
 - The loyalty bonus is the amount for the whole contract. FM shows what's left to pay.
-- For a player on loan, you're editing the contract with the club that owns him.
-- A player who moves club keeps his wage, expiry date, and clauses, and there's no fee. A loan lasts until the end of the season, and the club that owns him keeps paying his wages.
+- For a player on loan, the Contract tab is his contract with the club that owns him, and Loan Options is his loan.
+- A player who moves club keeps his wage, expiry date, and clauses, and there's no fee.
+- A new loan lasts until the end of the season, with no fees. The club that owns him keeps paying his wages and can recall him. You can change all of that afterwards.
+- Changing a loan's fees changes the borrowing club's money too, as when FM agrees a loan. Monthly fees come out of its transfer budget. A future fee with a condition is paid from its balance up front, and paid back if the condition isn't met.
+- End Loan works at any time, even outside the transfer window. Any future fee is dropped.
+- On FM's own loan screen, the "when unused" figure under the wage is the monthly fee, not the wage.
 - FM works out familiarity from more than training, so it may not reach 100% for every player.
 - The objectives you can remove are those on FM's Actionable Objectives tabs. FM can set new ones later.
-- Contracts, moves, and Quick Options can't be used while FM is saving or processing days.
+- Contracts, loans, moves, and Quick Options can't be used while FM is saving or processing days.
 
 ## Before you start
 
