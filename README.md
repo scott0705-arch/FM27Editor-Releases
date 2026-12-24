@@ -1,8 +1,8 @@
 # FM27 Editor
 
-A free in-game editor for players, their contracts and loans, and your team in Football Manager 27 on PC (Xbox app version).
+A free in-game editor for players, staff, their contracts and loans, and your team in Football Manager 27 on PC (Xbox app version).
 
-Open a player's profile, click the quill-and-inkpot button next to FM's Search button (or press F7), pick a tab, type new values, and click Apply. Changes show in the game straight away, and are kept when you save.
+Open a player's or staff member's profile, click the quill-and-inkpot button next to FM's Search button (or press F7), pick a tab, type new values, and click Apply. Changes show in the game straight away, and are kept when you save.
 
 **Player Stats**
 
@@ -12,7 +12,19 @@ Open a player's profile, click the quill-and-inkpot button next to FM's Search b
 - left and right foot
 - position ratings
 
+**Staff Stats**
+
+- Current and Potential Ability
+- coaching, mental, knowledge, and medical attributes, as numbers from 1 to 20
+- personality
+
+To edit your own manager's stats, open Staff Stats while no one's profile is open. Your own contract can't be edited.
+
+Someone who both plays and coaches, such as a player/manager, has both stats tabs.
+
 **Contract**
+
+For players and staff. Rows and buttons that only make sense for a player are hidden or greyed out for staff.
 
 - wage, loyalty bonus, and contract type
 - start date, expiry date, and the date he joined
@@ -20,7 +32,7 @@ Open a player's profile, click the quill-and-inkpot button next to FM's Search b
 - agreed playing time, now and in a later season
 - bonuses and clauses: change, add, or remove them, including release clauses with an expiry date
 - competition bonuses: change or remove them, or add one for a competition his club is in
-- move him to another club
+- move him to your club or another
 - commit him to your national team or another he has the nationality for, even if he already has caps
 - terminate his contract, which makes him a free agent with no payoff
 
@@ -53,6 +65,9 @@ Good to know:
 - Wages and fees are in pounds, whichever currency FM is set to. FM rounds the figures it shows, and the editor shows the exact ones.
 - The loyalty bonus is the amount for the whole contract. FM shows what's left to pay.
 - For a player on loan, the Contract tab is his contract with the club that owns him, and Loan Options is his loan.
+- Staff who move club keep their job, but FM sets the wage and dates of the new contract, and it may differ from the old one.
+- A club can only have one manager and one director of football, so terminate the current one's contract before you move another in.
+- Chairpersons, owners, and presidents can't be moved or have their contract terminated.
 - A player who moves club keeps his wage, expiry date, and clauses, and there's no fee.
 - A new loan lasts until the end of the season, with no fees. The club that owns him keeps paying his wages and can recall him. You can change all of that afterwards.
 - Changing a loan's fees changes the borrowing club's money too, as when FM agrees a loan. Monthly fees come out of its transfer budget. A future fee with a condition is paid from its balance up front, and paid back if the condition isn't met.
@@ -88,7 +103,7 @@ To update, close the game and run the new version's `Install.cmd`.
 ## If it says "Read-only"
 
 - **Online game:** the editor shows a player's values but never changes anything in an online game.
-- **Check failed:** before allowing edits, the editor compares what it reads with what the game shows for your squad. Stats and contracts are checked separately. If they don't match, which is most likely after a game update, editing stays off until there's a new version.
+- **Check failed:** before allowing edits, the editor compares what it reads with what the game shows for your squad and staff. Player stats, staff stats, and contracts are checked separately. If they don't match, which is most likely after a game update, editing stays off until there's a new version.
 
 ## Reporting a problem
 
