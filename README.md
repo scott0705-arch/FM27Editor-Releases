@@ -1,6 +1,6 @@
 # FM27 Editor
 
-A free in-game editor for players, staff, their contracts and loans, and your team in Football Manager 27 on PC (Xbox app version).
+A free in-game editor for players, staff, their contracts and loans, and your team in Football Manager 27 on PC (Xbox app version). It also adds hidden attributes to FM's own player lists and player search.
 
 Open a player's or staff member's profile, click the quill-and-inkpot button next to FM's Search button (or press F7), pick a tab, type new values, and click Apply. Changes show in the game straight away, and are kept when you save.
 
@@ -60,6 +60,18 @@ These work on the whole team you manage, straight away:
 - remove all unhappiness, along with any promises you made about it
 - remove a board or supporter objective
 
+**Hidden attributes in FM's lists and search**
+
+These are in FM's own menus, so you don't need to open the editor window. They cover:
+
+- Current and Potential Ability
+- the hidden attributes and personality: Adaptability, Ambition, Consistency, Controversy, Dirtiness, Important Matches, Injury Proneness, Loyalty, Pressure, Professionalism, Sportsmanship, Temperament, and Versatility
+- asking price, work permit points, and whether he's a newgen
+
+To see them in a list, right-click a column header, then choose Insert Column > Hidden. That works in the squad, player search, shortlist, recruitment focus, and loans lists. You can sort by them and keep them in your custom views. The two loans tabs also get FM's column menu, which FM leaves out of them, and Suggestions gets the view drop-down too.
+
+To search by them, go to Player Database > Edit Search > Add Condition > Hidden. They work like FM's own conditions, with Is At Least, Is At Most, Is Between, and Is Not Between (newgen is just Yes or No), and you can mix them with FM's. They're remembered when you save a filter or save the game.
+
 Good to know:
 
 - Wages and fees are in pounds, whichever currency FM is set to. FM rounds the figures it shows, and the editor shows the exact ones.
@@ -76,6 +88,11 @@ Good to know:
 - FM works out familiarity from more than training, so it may not reach 100% for every player.
 - The objectives you can remove are those on FM's Actionable Objectives tabs. FM can set new ones later.
 - Contracts, loans, moves, and Quick Options can't be used while FM is saving or processing days.
+- Hidden conditions check every player the search covers. FM only ever lists the first 10,000 players it finds, so narrow the search if you find more than that.
+- Hidden conditions always all apply, so there's no "or" for them.
+- If you edit a player while a search is on screen, the results catch up the next time you search.
+- FM's own filter files don't hold hidden conditions, so a filter you share with someone else won't have them.
+- Hidden columns and conditions haven't been tested in national team lists, and hidden conditions haven't been tested in online games.
 
 ## Before you start
 
@@ -105,6 +122,8 @@ To update, close the game and run the new version's `Install.cmd`.
 - **Online game:** the editor shows a player's values but never changes anything in an online game.
 - **Check failed:** before allowing edits, the editor compares what it reads with what the game shows for your squad and staff. Player stats, staff stats, and contracts are checked separately. If they don't match, which is most likely after a game update, editing stays off until there's a new version.
 
+If Hidden is missing from the Add Condition menu, the editor didn't recognise FM's search, which is also most likely after a game update. FM's own search still works as normal.
+
 ## Reporting a problem
 
 Open an issue here, say what you did and what happened, and attach `Content\BepInEx\LogOutput.log`.
@@ -112,6 +131,8 @@ Open an issue here, say what you did and what happened, and attach `Content\BepI
 ## Uninstall
 
 Delete `Content\BepInEx\plugins\FM27Editor`. To turn off BepInEx as well, delete `winhttp.dll` from `Content`. Edits you've already saved stay in your save.
+
+FM carries on without the hidden columns and conditions: your views, filters, and saves still open, with only FM's own columns and conditions in them. The hidden conditions you've saved are in `FM27Editor.filters.txt` and `FM27Editor.searches.txt` in `Content\BepInEx\config`, which you can delete too.
 
 ## Licence
 
