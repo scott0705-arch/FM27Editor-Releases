@@ -1,6 +1,6 @@
 # FM27 Editor
 
-A free in-game editor for players, staff, their contracts and loans, and your team in Football Manager 27 on PC (Xbox app version). It also adds hidden attributes to FM's own player lists and player search.
+A free in-game editor for players, staff, their contracts and loans, clubs, and your team in Football Manager 27 on PC (Xbox app version). It also adds hidden attributes to FM's own player lists and player search.
 
 Open a player's or staff member's profile, click the quill-and-inkpot button next to FM's Search button (or press F7), pick a tab, type new values, and click Apply. Changes show in the game straight away, and are kept when you save.
 
@@ -60,6 +60,16 @@ These work on the whole team you manage, straight away:
 - remove all unhappiness, along with any promises you made about it
 - remove a board or supporter objective
 
+**Club**
+
+For your club, or any other you search for:
+
+- reputation
+- training, youth, and corporate facilities, junior coaching, and youth recruitment
+- average, minimum, and maximum attendance
+- stadium capacity, seats, how much of it is in use, the most it can be expanded to, and pitch condition
+- balance, transfer budget, and wage budget
+
 **Hidden attributes in FM's lists and search**
 
 These are in FM's own menus, so you don't need to open the editor window. They cover:
@@ -86,8 +96,13 @@ Good to know:
 - End Loan works at any time, even outside the transfer window. Any future fee is dropped.
 - On FM's own loan screen, the "when unused" figure under the wage is the monthly fee, not the wage.
 - FM works out familiarity from more than training, so it may not reach 100% for every player.
+- A club's attendance figures are how many fans want to come, so they can be higher than the capacity. FM still limits the crowd to the capacity.
+- To make a stadium bigger straight away, change the capacity, the seats, and the capacity in use. "Can Be Expanded To" is the limit for expansions you ask the board for.
+- If clubs share a stadium, a change to it counts for all of them. A B team can use its parent club's facilities and balance, so those change for the parent club too. The Club tab says when either applies.
+- A change to a club's balance shows as "other" income or spending in its finances.
+- FM doesn't keep full accounts for every club. Where it doesn't, the money and corporate facilities can't be edited.
 - The objectives you can remove are those on FM's Actionable Objectives tabs. FM can set new ones later.
-- Contracts, loans, moves, and Quick Options can't be used while FM is saving or processing days.
+- Contracts, loans, moves, clubs, and Quick Options can't be used while FM is saving or processing days.
 - Hidden conditions check every player the search covers. FM only ever lists the first 10,000 players it finds, so narrow the search if you find more than that.
 - Hidden conditions always all apply, so there's no "or" for them.
 - If you edit a player while a search is on screen, the results catch up the next time you search.
@@ -120,7 +135,8 @@ To update, close the game and run the new version's `Install.cmd`.
 ## If it says "Read-only"
 
 - **Online game:** the editor shows a player's values but never changes anything in an online game.
-- **Check failed:** before allowing edits, the editor compares what it reads with what the game shows for your squad and staff. Player stats, staff stats, and contracts are checked separately. If they don't match, which is most likely after a game update, editing stays off until there's a new version.
+- **Check failed:** before allowing edits, the editor compares what it reads with what the game shows for your squad, staff, and club. Player stats, staff stats, contracts, and clubs are checked separately. If they don't match, which is most likely after a game update, editing stays off until there's a new version.
+- **No club:** the Club tab uses the club you manage for its check, so it's read-only if you're unemployed or only manage a national team.
 
 If Hidden is missing from the Add Condition menu, the editor didn't recognise FM's search, which is also most likely after a game update. FM's own search still works as normal.
 
